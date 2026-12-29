@@ -1,1 +1,1 @@
-{"code":"device_offline","httpStatusCode":404,"message":"device is offline","traceId":"5b3379e3d47732b8c7dbcf601a255456"}
+{"error":"Device 'camera' is unavailable: offline","name":"DEVICE_UNAVAILABLE_ERROR","device":"camera","reason":"offline"}
