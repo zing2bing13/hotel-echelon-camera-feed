@@ -1,1 +1,1 @@
-{"code":"device_offline","httpStatusCode":404,"message":"device is offline","traceId":"e223be9f4505daf05036eec01b2191ab"}
+{"code":"DeviceTimeout","httpStatusCode":408,"message":"Device ID: 1C6A1B5933B20000000008D3ED0000000000094CA4DF0000000067CC0E86:1406332704, Request ID: ff4cea439aed3ad9e4f92ee743af170c, Error: timeout","traceId":"ff4cea439aed3ad9e4f92ee743af170c"}
